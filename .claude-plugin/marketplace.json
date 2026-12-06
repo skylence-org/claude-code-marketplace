@@ -378,6 +378,24 @@
         "action-boundary",
         "architecture-review"
       ]
+    },
+    {
+      "name": "claudecodemonitor-hud-mod",
+      "source": {
+        "source": "git-subdir",
+        "url": "XVE-BV/claude-marketplace",
+        "path": "plugins/claudecodemonitor-hud-mod",
+        "ref": "main"
+      },
+      "description": "HUD band above the prompt: the session's model and effort beside the ones your settings set, the advisor model, the git branch, and context against the auto-compact window. Needs Claude Code 2.1.287+. One copy, in XVE-BV/claude-marketplace.",
+      "homepage": "https://github.com/XVE-BV/claude-marketplace",
+      "author": {
+        "name": "XVE"
+      },
+      "tags": [
+        "hud",
+        "monitor"
+      ]
     }
   ]
 }
